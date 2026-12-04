@@ -38,6 +38,68 @@ export default function App() {
         { title: "Fee Structure", tag: "Transparency", brief: "Complete Free Education.", img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800", icon: "ph-coins", size: "tall", colSpan: 2, weight: "0.6 MB", pdfPath: "/PDF's/School Fees.pdf" },
         { title: "Academic Calendar", tag: "Planning", brief: "Annual schedule of holidays, examinations, and major events.", img: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=800", icon: "ph-calendar-blank", size: "short", colSpan: 1, weight: "1.9 MB", pdfPath: "/PDF's/Academic Calendar 26-27.pdf" }
       ]
+    },
+    {
+      id: 'D',
+      title: 'Others',
+      gridId: 'grid-others',
+      items: [
+        { 
+          title: "COR (Certificate of Recognition)", 
+          tag: "Recognition", 
+          brief: "Official Certificate of Recognition issued under the Right to Education (RTE) Act.", 
+          img: "https://plus.unsplash.com/premium_photo-1661549683908-b11e9855c469?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-seal-check", 
+          size: "tall", 
+          colSpan: 2, 
+          weight: "1.4 MB", 
+          pdfPath: "/PDF's/COR_26-27.pdf" 
+        },
+        { 
+          title: "NOC Post Facto", 
+          tag: "Approval", 
+          brief: "Post-facto No Objection Certificate ratification issued by the competent authority.", 
+          img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-stamp", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "1.1 MB", 
+          pdfPath: "/PDF's/NOC_postfacto.pdf" 
+        },
+        { 
+          title: "Land Certificate", 
+          tag: "Property", 
+          brief: "Certified land ownership, lease deed, and campus area verification document.", 
+          img: "https://plus.unsplash.com/premium_photo-1661371499971-d01cf0a7cf97?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-map-pin-area", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "2.4 MB", 
+          pdfPath: "/PDF's/Land_Certificate.pdf" 
+        },
+        { 
+          title: "Self Affidavit", 
+          tag: "Declaration", 
+          brief: "Sworn legal affidavit declaring adherence to affiliation norms and non-proprietary status.", 
+          img: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-file-text", 
+          size: "short", 
+          colSpan: 2, 
+          weight: "0.9 MB", 
+          pdfPath: "/PDF's/Self_affidavit.pdf" 
+        },
+        { 
+          title: "Self Certificate", 
+          tag: "Compliance", 
+          brief: "Institutional self-certification verifying authenticity of all submitted records.", 
+          img: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-signature", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "0.8 MB", 
+          pdfPath: "/PDF's/Self_Certificate.pdf" 
+        }
+      ]
     }
   ];
 
