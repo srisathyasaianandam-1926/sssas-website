@@ -15,7 +15,7 @@ export default function App() {
       items: [
         { title: "Affiliation Grant", tag: "Identity", brief: "Details of CBSE Affiliation", img: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&q=80&w=800", icon: "ph-building", size: "tall", colSpan: 2, weight: "1.2 MB", pdfPath: "/PDF's/Affiliation Grant.pdf" },
         { title: "Trust Deed", tag: "Structure", brief: "Current list of the School Managing Committee members and designations.", img: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=800", icon: "ph-users-three", size: "short", colSpan: 1, weight: "0.8 MB", pdfPath: "/PDF's/Trust Deed.pdf" },
-        { title: "PTA Details", tag: "Collaboration", brief: "Executive body members of the Parent Teacher Association.", img: "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800", icon: "ph-handshake", size: "short", colSpan: 1, weight: "0.5 MB", pdfPath: "/PDF's/Teacher Details.pdf" }
+        { title: "Teaching Staff Details", tag: "Collaboration", brief: "Our dedicated team of educators", img: "https://plus.unsplash.com/premium_photo-1663040197283-fae88b360dad?auto=format&fit=crop&q=80&w=800", icon: "ph-handshake", size: "short", colSpan: 1, weight: "0.5 MB", pdfPath: "/PDF's/Teacher_Details.pdf" }
       ]
     },
     {
@@ -24,9 +24,9 @@ export default function App() {
       gridId: 'grid-safety',
       items: [
         { title: "NOC Certificate", tag: "Compliance", brief: "No Objection Certificate issued by the State Education Department.", img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800", icon: "ph-file-check", size: "tall", colSpan: 1, weight: "1.5 MB", pdfPath: "/PDF's/NOC.pdf" },
-        { title: "Building Safety", tag: "Infrastructure", brief: "Certified structural stability analysis and occupancy clearance certificates.", img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800", icon: "ph-buildings", size: "short", colSpan: 2, weight: "4.5 MB", pdfPath: "/PDF's/Building Safety Certificate.pdf" },
-        { title: "Fire Safety Audit", tag: "Safety", brief: "Updated fire prevention and safety systems clearance from local authorities.", img: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&q=80&w=800", icon: "ph-fire-extinguisher", size: "short", colSpan: 1, weight: "2.1 MB", pdfPath: "/PDF's/Fire Safety.pdf" },
-        { title: "Health & Water", tag: "Environment", brief: "Safe drinking water and sanitary condition certificate from health dept.", img: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&q=80&w=800", icon: "ph-drop", size: "short", colSpan: 1, weight: "1.1 MB", pdfPath: "/PDF's/Health & Sanitation.pdf" }
+        { title: "Building Safety", tag: "Infrastructure", brief: "Certified structural stability analysis and occupancy clearance certificates.", img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80&w=800", icon: "ph-buildings", size: "short", colSpan: 2, weight: "4.5 MB", pdfPath: "/PDF's/Buidling_Safety_Certificate.pdf" },
+        { title: "Fire Safety Audit", tag: "Safety", brief: "Updated fire prevention and safety systems clearance from local authorities.", img: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&q=80&w=800", icon: "ph-fire-extinguisher", size: "short", colSpan: 1, weight: "2.1 MB", pdfPath: "/PDF's/Fire_Safety_Certificate.pdf" },
+        { title: "Health & Water", tag: "Environment", brief: "Safe drinking water and sanitary condition certificate from health dept.", img: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?auto=format&fit=crop&q=80&w=800", icon: "ph-drop", size: "short", colSpan: 1, weight: "1.1 MB", pdfPath: "/PDF's/Health_Sanitation_Certificate.pdf" }
       ]
     },
     {
@@ -36,7 +36,69 @@ export default function App() {
       items: [
         { title: "Board Result Class X", tag: "Excellence", brief: "Statistical analysis of Class 10 board results for the last 3 years.", img: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800", icon: "ph-chart-bar", size: "short", colSpan: 1, weight: "2.3 MB", pdfPath: "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" },
         { title: "Fee Structure", tag: "Transparency", brief: "Complete Free Education.", img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&q=80&w=800", icon: "ph-coins", size: "tall", colSpan: 2, weight: "0.6 MB", pdfPath: "/PDF's/School Fees.pdf" },
-        { title: "Academic Calendar", tag: "Planning", brief: "Annual schedule of holidays, examinations, and major events.", img: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=800", icon: "ph-calendar-blank", size: "short", colSpan: 1, weight: "1.9 MB", pdfPath: "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" }
+        { title: "Academic Calendar", tag: "Planning", brief: "Annual schedule of holidays, examinations, and major events.", img: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&q=80&w=800", icon: "ph-calendar-blank", size: "short", colSpan: 1, weight: "1.9 MB", pdfPath: "/PDF's/Academic Calendar 26-27.pdf" }
+      ]
+    },
+    {
+      id: 'D',
+      title: 'Others',
+      gridId: 'grid-others',
+      items: [
+        { 
+          title: "COR (Certificate of Recognition)", 
+          tag: "Recognition", 
+          brief: "Official Certificate of Recognition issued under the Right to Education (RTE) Act.", 
+          img: "https://plus.unsplash.com/premium_photo-1661549683908-b11e9855c469?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-seal-check", 
+          size: "tall", 
+          colSpan: 2, 
+          weight: "1.4 MB", 
+          pdfPath: "/PDF's/COR_26-27.pdf" 
+        },
+        { 
+          title: "NOC Post Facto", 
+          tag: "Approval", 
+          brief: "Post-facto No Objection Certificate ratification issued by the competent authority.", 
+          img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-stamp", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "1.1 MB", 
+          pdfPath: "/PDF's/NOC_postfacto.pdf" 
+        },
+        { 
+          title: "Land Certificate", 
+          tag: "Property", 
+          brief: "Certified land ownership, lease deed, and campus area verification document.", 
+          img: "https://plus.unsplash.com/premium_photo-1661371499971-d01cf0a7cf97?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-map-pin-area", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "2.4 MB", 
+          pdfPath: "/PDF's/Land_Certificate.pdf" 
+        },
+        { 
+          title: "Self Affidavit", 
+          tag: "Declaration", 
+          brief: "Sworn legal affidavit declaring adherence to affiliation norms and non-proprietary status.", 
+          img: "https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-file-text", 
+          size: "short", 
+          colSpan: 2, 
+          weight: "0.9 MB", 
+          pdfPath: "/PDF's/Self_affidavit.pdf" 
+        },
+        { 
+          title: "Self Certificate", 
+          tag: "Compliance", 
+          brief: "Institutional self-certification verifying authenticity of all submitted records.", 
+          img: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&q=80&w=800", 
+          icon: "ph-signature", 
+          size: "short", 
+          colSpan: 1, 
+          weight: "0.8 MB", 
+          pdfPath: "/PDF's/Self_Certificate.pdf" 
+        }
       ]
     }
   ];
@@ -63,8 +125,8 @@ export default function App() {
         <div className="hero-bg-blur"></div>
         <div className="hero-content">
           <h1 className="hero-title serif">
-            Trust & <br />
-            <span className="gold-text">Governance</span>
+            Mandatory<br />
+            <span className="gold-text">Public Disclosure</span>
           </h1>
           <p className="hero-description">
             A visual and technical archive of institutional integrity. Explore our mandatory disclosures, safety certifications, and academic milestones.
