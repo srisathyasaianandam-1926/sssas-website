@@ -63,8 +63,8 @@ export default function App() {
         <div className="hero-bg-blur"></div>
         <div className="hero-content">
           <h1 className="hero-title serif">
-            Trust & <br />
-            <span className="gold-text">Governance</span>
+            Mandatory<br />
+            <span className="gold-text">Public Disclosure</span>
           </h1>
           <p className="hero-description">
             A visual and technical archive of institutional integrity. Explore our mandatory disclosures, safety certifications, and academic milestones.
