@@ -6,7 +6,7 @@ A professional school website built with **React 19 + Vite + Tailwind CSS v4 + F
 
 ## 🎨 Design
 
-- **Color Scheme:** Maroon (`#6B1A2A`) + Gold (`#C9963A`) + Cream (`#FDFAF5`)
+- **Color Schemes:** Maroon (`#6B1A2A`) + Gold (`#C9963A`) + Cream (`#FDFAF5`)
 - **Display Font:** Cormorant Garamond (serif, Google Fonts)
 - **Body Font:** DM Sans (Google Fonts)
 - **Inspired by:** sssihl.edu.in — institutional, dignified, professional
