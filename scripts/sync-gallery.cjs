@@ -2,8 +2,8 @@ const fs = require('fs');
 const path = require('path');
 
 // UPDATE THIS to match the exact path of your JSON file inside src/ (e.g., 'src/data/gallery.json')
-const JSON_PATH = 'src/gallery.json';
-const TECH_FEST_DIR = 'public/Images/Tech Fest';
+const JSON_PATH = 'src/Gallery.json';
+const TECH_FEST_DIR = 'public/Images/Tech_Fest';
 const TARGET_KEY = 'photo-tech_fest';
 
 if (!fs.existsSync(JSON_PATH)) {
